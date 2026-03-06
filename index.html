@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Jeksen - Modern</title>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        /* BODY & CONTAINER */
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #c3ecf7, #ffffff);
+            margin: 0;
+            padding: 0;
+        }
+        .container {
+            max-width: 950px;
+            margin: 30px auto;
+            background: linear-gradient(135deg, #ffffff, #dfe9f3);
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+        }
+
+        /* PROFILE DUA KOLOM */
+        .profile { display: flex; flex-wrap: wrap; gap: 25px; }
+        .left { flex:1; min-width:200px; }
+        .right { flex:2; min-width:300px; }
+
+        /* FOTO PROFIL */
+        .profile-img {
+            width: 100%;
+            max-width: 200px;
+            border-radius: 50%;
+            display: block;
+            margin: 0 auto;
+            transition: transform 0.3s;
+        }
+        .profile-img:hover { transform: scale(1.1); }
+
+        /* NAMA & DESKRIPSI */
+        h1 { text-align:center; font-weight:700; font-size:38px; color:#2c3e50; margin-bottom:5px;}
+        p { line-height:1.6; font-size:16px; color:#34495e; }
+
+        /* TOMBOL */
+        .btn {
+            display: inline-block;
+            background-color: #2980b9;
+            color:white;
+            padding:12px 25px;
+            margin:5px 10px 5px 0;
+            border-radius:8px;
+            text-decoration:none;
+            font-weight:600;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition:0.3s;
+        }
+        .btn:hover { background-color:#3498db; transform: scale(1.1); }
+
+        .hire-btn {
+            background-color: #27ae60;
+        }
+        .hire-btn:hover { background-color:#2ecc71; transform: scale(1.1); box-shadow:0 10px 20px rgba(0,0,0,0.3); }
+
+        /* SKILL BAR */
+        .skills p { margin-bottom:5px; font-weight:500; }
+        .skill-bar {
+            background-color:#ddd;
+            border-radius:10px;
+            overflow:hidden;
+            height:22px;
+            margin-bottom:12px;
+        }
+        .skill-level {
+            height:100%;
+            width:0;
+            border-radius:10px;
+            background: linear-gradient(90deg, #2980b9, #6dd5fa);
+            transition: width 1.2s ease-in-out;
+        }
+
+        /* PORTFOLIO */
+        .portfolio { margin-top:35px; }
+        .projects {
+            display:flex;
+            flex-wrap:wrap;
+            gap:25px;
+        }
+        .project-card {
+            position:relative;
+            background-color:#ecf0f1;
+            padding:15px;
+            border-radius:15px;
+            flex:1 1 250px;
+            box-shadow:0px 8px 18px rgba(0,0,0,0.15);
+            transition:0.3s;
+            overflow:hidden;
+        }
+        .project-card:hover {
+            transform: translateY(-10px) rotate(-1deg);
+            box-shadow:0px 15px 30px rgba(0,0,0,0.25);
+        }
+        .project-img {
+            width:100%;
+            border-radius:12px;
+            margin:10px 0;
+        }
+        .project-card:hover::after {
+            content: "Lihat Detail";
+            position:absolute;
+            top:50%;
+            left:50%;
+            transform: translate(-50%, -50%);
+            color:white;
+            font-weight:bold;
+            background-color: rgba(0,0,0,0.6);
+            padding:10px 20px;
+            border-radius:10px;
+        }
+
+        /* LINKS */
+        a { color:#2980b9; text-decoration:none; }
+        a:hover { text-decoration:underline; }
+
+        /* RESPONSIVE */
+        @media (max-width: 700px) {
+            .profile { flex-direction: column; align-items:center; }
+            .right { width:100%; }
+            .skills ul { justify-content:center; }
+            .btn { width:100%; text-align:center; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="profile">
+        <div class="left">
+            <img src="Foto.jpg.jpg" alt="Foto Profil Jeksen" class="profile-img">
+        </div>
+        <div class="right">
+            <h1>Halo, Nama Saya Jeksen</h1>
+            <p style="text-align:center;">Mahasiswa Sistem Informasi di Medan</p>
+            <a href="mailto:jeksen@email.com" class="btn hire-btn">Hire Me / Contact</a>
+
+            <!-- SKILL -->
+            <div class="skills">
+                <h2>Skill Saya</h2>
+                <p>Python</p>
+                <div class="skill-bar"><div class="skill-level" style="width:70%"></div></div>
+                <p>HTML & CSS</p>
+                <div class="skill-bar"><div class="skill-level" style="width:80%"></div></div>
+                <p>Video Editing</p>
+                <div class="skill-bar"><div class="skill-level" style="width:60%"></div></div>
+            </div>
+
+            <!-- KONTAK -->
+            <div class="contact">
+                <h2>Kontak</h2>
+                <p>Email: <a href="mailto:jeksen@email.com">jeksen@email.com</a></p>
+                <p>Instagram: <a href="https://www.instagram.com/">@jeksen</a></p>
+                <a href="mailto:jeksen@email.com" class="btn">Email Saya</a>
+                <a href="https://www.instagram.com/" target="_blank" class="btn">Instagram</a>
+            </div>
+
+            <!-- HOBI -->
+            <div class="hobby">
+                <h2>Hobi</h2>
+                <p>Gaming, Editing Video, Belajar Coding</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- PORTFOLIO -->
+    <div class="portfolio">
+        <h2>Portfolio / Project</h2>
+        <div class="projects">
+            <div class="project-card">
+                <h3>Website UMKM Sederhana</h3>
+                <img src="umkm.png" alt="Website UMKM" class="project-img">
+                <p>Website profil usaha kecil dengan HTML & CSS.</p>
+            </div>
+            <div class="project-card">
+                <h3>Video Highlight Mobile Legends</h3>
+                <video controls class="project-img">
+                    <source src="ml_highlight.mp4" type="video/mp4">
+                    Browser kamu tidak mendukung video.
+                </video>
+                <p>Clip video 30 detik dengan efek zoom & subtitle.</p>
+            </div>
+            <div class="project-card">
+                <h3>Project Python Sederhana</h3>
+                <img src="python_project.png" alt="Project Python" class="project-img">
+                <p>Kalkulator sederhana & program data mahasiswa.</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- JS untuk skill bar animasi -->
+<script>
+window.addEventListener('load', () => {
+    document.querySelectorAll('.skill-level').forEach(skill => {
+        let width = skill.style.width;
+        skill.style.width = '0';
+        setTimeout(() => { skill.style.width = width; }, 100);
+    });
+});
+</script>
+
+</body>
+</html>
